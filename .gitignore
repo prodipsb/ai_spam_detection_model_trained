@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+.env
+
+# Compiled Python files
+__pycache__/
+*.pyc
+
+# ML model files
+*.pkl
+
+
+# VS Code settings
+.vscode/
